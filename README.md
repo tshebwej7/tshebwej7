@@ -77,6 +77,18 @@ Completed the Responsive Web Design certification, covering practical HTML and C
 
 Completed the JavaScript curriculum, strengthening understanding of programming fundamentals, JavaScript syntax, functions, arrays, objects, DOM-related concepts, and interactive web development.
 
+
+
+### Yoast SEO Academy — WordPress, SEO & Content Management
+**Four courses completed**
+
+- [WordPress for beginners — Certificate](https://academy.yoast.com/certificate/8218/2006873/c1b7f665c4db1143cfac904652c32b31/1/)
+- [SEO for beginners — Certificate](https://academy.yoast.com/certificate/2558/2006873/b87aaa935b903552e1c1ac37c6647165/1/)
+- [Structured data 1: the basics — Certificate](https://academy.yoast.com/certificate/14998/2006873/30c0d44ead8fcb79dba08d0e2f06e75a/1/)
+- [Block editor training — Certificate](https://academy.yoast.com/certificate/13150/2006873/4e58c099517fa1bc68df5438490e829d/1/)
+
+These courses cover WordPress website setup and maintenance, SEO fundamentals, introductory structured data, and creating content with the WordPress block editor.
+
 ### Generative AI for Software Development — WeThinkCode_
 **Certified**
 
